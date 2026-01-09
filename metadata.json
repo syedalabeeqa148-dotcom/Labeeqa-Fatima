@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Pakistan Public Bus Transport System (OOP Simulation)",
+  "description": "A comprehensive web-based simulation of a bus transport system featuring smart card issuance, fare calculation, and visual journey tracking, designed to demonstrate Object-Oriented Programming concepts in C++ and TypeScript.",
+  "requestFramePermissions": []
+}
